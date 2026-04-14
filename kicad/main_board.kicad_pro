@@ -762,7 +762,7 @@
         "uuid": "3c082c72-c82b-4256-b7a7-9c550c226441"
       }
     ],
-    "used_designators": "J8,Q6-10",
+    "used_designators": "Q1-10,R1-10,LED1,J1-7,D1-2,C1,A1,#PWR1-26",
     "variants": []
   },
   "sheets": [
